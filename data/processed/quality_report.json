@@ -1,0 +1,34 @@
+{
+ "raw_rows": 1852,
+ "empty_rows": 56,
+ "no_replacement_rows": 2,
+ "no_request_rows": 0,
+ "clean_rows": 1794,
+ "unique_pairs": 762,
+ "unique_pairs_by_year": {
+  "2022": 432,
+  "2023": 330
+ },
+ "unique_requests_raw": 521,
+ "multi_variant_rows": 1061,
+ "glued_variant_cells": 200,
+ "tgt_trailing_spaces": 187,
+ "tgt_equals_src": 29,
+ "has_ttt_share": 0.7146042363433668,
+ "variants_total_rows": 1794,
+ "per_sheet": {
+  "2022|НГП": 512,
+  "2022|ОБС, НКТ": 314,
+  "2023|НГП": 785,
+  "2023|ОБС, НКТ": 241
+ },
+ "train_pairs": 432,
+ "test_pairs": 330,
+ "test_seen": 145,
+ "test_new": 185,
+ "unique_templates": 167,
+ "templates_train": 94,
+ "templates_test_seen_share": 67.6,
+ "templates_test_seen_share_new": 59.5,
+ "diam_le_530_share": 96.7
+}

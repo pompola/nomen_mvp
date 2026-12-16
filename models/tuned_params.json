@@ -1,0 +1,9 @@
+{
+ "C": 30.0,
+ "boost": 5.0,
+ "tau": 0.4685,
+ "coverage_oof": 0.41898148148148145,
+ "precision_oof": 0.9502762430939227,
+ "cv_folds": 5,
+ "train_pairs": 432
+}
